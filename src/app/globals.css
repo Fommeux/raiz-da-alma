@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --color-creme: #f8f4ec;
+  --color-marfim: #fffdf8;
+  --color-areia: #e9dcc6;
+  --color-areia-escura: #c9b48f;
+  --color-dourado: #b08d57;
+  --color-oliva: #5e6b3d;
+  --color-oliva-escuro: #3d4628;
+  --color-tinta: #2d2b26;
+  --color-cinza: #6f6a60;
+
+  --font-serif: var(--fonte-titulo), "Cormorant Garamond", Georgia, serif;
+  --font-sans: var(--fonte-texto), "Jost", system-ui, sans-serif;
+
+  --ease-calma: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background: var(--color-creme);
+  color: var(--color-tinta);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-areia);
+}
+
+/* Some com a barra de rolagem dos carrosséis */
+.sem-barra {
+  scrollbar-width: none;
+}
+.sem-barra::-webkit-scrollbar {
+  display: none;
+}
+
+/* Etiqueta de papel kraft, inspirada nas etiquetas escritas à mão */
+.kraft {
+  background: linear-gradient(135deg, #d9c19b 0%, #cdb185 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

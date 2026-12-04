@@ -1,0 +1,61 @@
+{
+  "marca": "Raiz da Alma",
+  "subtitulo": "Pedras",
+  "slogan": "Colares com propósito",
+  "artesa": "Nome da Artesã",
+  "cidade": "Santa Catarina",
+  "whatsapp": "5548988350050",
+  "instagram": "raizdaalmapedras",
+  "email": "",
+  "siteUrl": "https://raizdaalma.vercel.app",
+
+  "inicio": {
+    "fraseImpacto": "Sua essência, traduzida em pedra.",
+    "textoAbertura": "Colares feitos à mão com pedras naturais, simbolismo e numerologia. Cada peça nasce com uma intenção — e encontra quem a reconhece.",
+    "fotoAbertura": "/fotos/abertura.jpg"
+  },
+
+  "feitoAMao": {
+    "titulo": "Feito à mão, uma pedra de cada vez",
+    "texto": [
+      "Cada colar começa com uma escolha silenciosa: a pedra certa, a cor que conversa com a outra, a intenção que vai guiar a peça.",
+      "Depois vem o tempo das mãos — passar conta por conta, ajustar o fecho, escrever à mão a frase que acompanha cada colar na sua etiqueta de papel kraft.",
+      "Nada é feito em série. Por isso, cada peça é única, como quem vai usá-la."
+    ],
+    "foto": "/fotos/sabedoria-1.jpg"
+  },
+
+  "depoimentos": [
+    {
+      "nome": "Nome da cliente",
+      "texto": "Escreva aqui um depoimento real de uma cliente. Este é só um exemplo para mostrar o lugar do texto.",
+      "exemplo": true
+    },
+    {
+      "nome": "Nome da cliente",
+      "texto": "Peça para suas clientes mandarem uma mensagem contando como foi receber a peça e cole aqui.",
+      "exemplo": true
+    },
+    {
+      "nome": "Nome da cliente",
+      "texto": "Prints de mensagens do WhatsApp ou comentários do Instagram são ótimas fontes de depoimentos.",
+      "exemplo": true
+    }
+  ],
+
+  "categorias": [
+    { "id": "colares", "nome": "Colares", "descricao": "Pedras naturais e pingentes de ágata", "foto": "/fotos/mente-luminosa-1.jpg" },
+    { "id": "pulseiras", "nome": "Pulseiras", "descricao": "Para usar todos os dias" },
+    { "id": "brincos", "nome": "Brincos", "descricao": "Delicados e luminosos" },
+    { "id": "aneis", "nome": "Anéis", "descricao": "Pequenos amuletos" },
+    { "id": "conjuntos", "nome": "Conjuntos", "descricao": "Para presentear" }
+  ],
+
+  "cuidadosPadrao": [
+    "Retire a peça para tomar banho, nadar ou dormir.",
+    "Evite contato com perfume, cremes e produtos de limpeza.",
+    "Guarde no saquinho de juta que acompanha a peça, longe de outras joias.",
+    "Limpe as pedras com um pano macio e seco.",
+    "Para energizar, deixe a peça sob a luz da lua cheia."
+  ]
+}

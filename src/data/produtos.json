@@ -1,0 +1,218 @@
+[
+  {
+    "slug": "colar-lider",
+    "nome": "Colar Líder",
+    "preco": 219.0,
+    "categoria": "colares",
+    "destaque": true,
+    "afirmacao": "Eu sou a força que lidera, regenera e permanece firme.",
+    "descricao": "Para a mulher líder, regeneradora e de presença firme. Contas de jade nefrita intercaladas com hematita, detalhes em olho de tigre e um pingente de ágata verde em fatia natural.",
+    "pedras": [
+      { "nome": "Jade nefrita", "significado": "Força e regeneração" },
+      { "nome": "Hematita", "significado": "Proteção e aterramento" },
+      { "nome": "Olho de tigre", "significado": "Foco e determinação" },
+      { "nome": "Ágata", "significado": "Equilíbrio e estabilidade" }
+    ],
+    "material": "Pedras naturais, pingente de ágata e fecho banhado a ouro",
+    "fotos": ["/fotos/lider-1.jpg"],
+    "fotos360": []
+  },
+  {
+    "slug": "colar-expressao",
+    "nome": "Colar Expressão",
+    "preco": 199.0,
+    "categoria": "colares",
+    "destaque": true,
+    "afirmacao": "Eu sou a expressão leve e fluida da minha verdade.",
+    "descricao": "Para a mulher comunicativa, autêntica e em livre expansão. Amazonita suave com pequenas hematitas, olho de tigre junto ao fecho e pingente de ágata azul.",
+    "pedras": [
+      { "nome": "Amazonita", "significado": "Comunicação e expressão" },
+      { "nome": "Olho de tigre", "significado": "Foco e proteção" },
+      { "nome": "Hematita", "significado": "Equilíbrio e aterramento" },
+      { "nome": "Ágata", "significado": "Harmonia e expansão" }
+    ],
+    "material": "Pedras naturais, pingente de ágata e fecho banhado a ouro",
+    "fotos": ["/fotos/expressao-1.jpg", "/fotos/expressao-2.jpg"],
+    "fotos360": []
+  },
+  {
+    "slug": "colar-mente-luminosa",
+    "nome": "Colar Mente Luminosa",
+    "preco": 209.0,
+    "categoria": "colares",
+    "destaque": true,
+    "afirmacao": "Eu sou a mente luminosa e a expressão pura da minha verdade.",
+    "descricao": "Fluorita em tons de verde-água e lilás, ametista e um pingente de ágata em fatia com centro turquesa.",
+    "pedras": [
+      { "nome": "Fluorita", "significado": "Clareza mental" },
+      { "nome": "Ametista", "significado": "Intuição e serenidade" },
+      { "nome": "Ágata", "significado": "Equilíbrio" }
+    ],
+    "material": "Pedras naturais, pingente de ágata e fecho banhado a ouro",
+    "fotos": ["/fotos/mente-luminosa-1.jpg"],
+    "fotos360": []
+  },
+  {
+    "slug": "colar-raizes",
+    "nome": "Colar Raízes",
+    "preco": 199.0,
+    "categoria": "colares",
+    "destaque": true,
+    "afirmacao": "Eu sou a força equilibrada que cria raízes firmes e manifesta a paz.",
+    "descricao": "Rodonita rosada com veios escuros, cristal e um pingente de ágata acinzentada de desenho único.",
+    "pedras": [
+      { "nome": "Rodonita", "significado": "Equilíbrio emocional" },
+      { "nome": "Cristal", "significado": "Clareza e amplificação" },
+      { "nome": "Ágata", "significado": "Estabilidade" }
+    ],
+    "material": "Pedras naturais, pingente de ágata e fecho banhado a ouro",
+    "fotos": ["/fotos/raizes-1.jpg"],
+    "fotos360": []
+  },
+  {
+    "slug": "colar-paz",
+    "nome": "Colar Paz",
+    "preco": 189.0,
+    "categoria": "colares",
+    "destaque": true,
+    "afirmacao": "Eu sou a paz que harmoniza e protege.",
+    "descricao": "Ágata preta listrada com toques de ametista junto ao fecho e um pingente de ágata escura.",
+    "pedras": [
+      { "nome": "Ágata preta", "significado": "Proteção" },
+      { "nome": "Ametista", "significado": "Calma e harmonia" }
+    ],
+    "material": "Pedras naturais, pingente de ágata e fecho banhado a ouro",
+    "fotos": ["/fotos/paz-1.jpg"],
+    "fotos360": []
+  },
+  {
+    "slug": "colar-sabedoria",
+    "nome": "Colar Sabedoria",
+    "preco": 189.0,
+    "categoria": "colares",
+    "destaque": false,
+    "afirmacao": "Eu sou a cura e a sabedoria que guiam meu ser.",
+    "descricao": "Contas verdes translúcidas, uma ametista junto ao fecho e pingente de ágata verde.",
+    "pedras": [
+      { "nome": "Aventurina verde", "significado": "Cura e prosperidade" },
+      { "nome": "Ametista", "significado": "Sabedoria" },
+      { "nome": "Ágata verde", "significado": "Equilíbrio" }
+    ],
+    "material": "Pedras naturais, pingente de ágata e fecho banhado a ouro",
+    "fotos": ["/fotos/sabedoria-1.jpg"],
+    "fotos360": []
+  },
+  {
+    "slug": "colar-intuicao",
+    "nome": "Colar Intuição",
+    "preco": 209.0,
+    "categoria": "colares",
+    "destaque": false,
+    "afirmacao": "Eu sou a luz e a intuição soberana.",
+    "descricao": "Fluorita multicolorida, contas azul-profundo junto ao pingente, olho de tigre no fecho e ágata azul em fatia.",
+    "pedras": [
+      { "nome": "Fluorita", "significado": "Clareza" },
+      { "nome": "Lápis-lazúli", "significado": "Intuição" },
+      { "nome": "Olho de tigre", "significado": "Proteção" },
+      { "nome": "Ágata azul", "significado": "Calma" }
+    ],
+    "material": "Pedras naturais, pingente de ágata e fecho banhado a ouro",
+    "fotos": ["/fotos/intuicao-1.jpg"],
+    "fotos360": []
+  },
+  {
+    "slug": "colar-magnetico",
+    "nome": "Colar Magnético",
+    "preco": 199.0,
+    "categoria": "colares",
+    "destaque": false,
+    "afirmacao": "Eu sou o poder magnético e a proteção inabalável.",
+    "descricao": "Ágata preta listrada, pirita dourada ao centro e pingente de ágata em tom fumê.",
+    "pedras": [
+      { "nome": "Ágata preta", "significado": "Proteção" },
+      { "nome": "Pirita", "significado": "Magnetismo e prosperidade" }
+    ],
+    "material": "Pedras naturais, pingente de ágata e fecho banhado a ouro",
+    "fotos": ["/fotos/magnetico-1.jpg"],
+    "fotos360": []
+  },
+  {
+    "slug": "colar-caminho",
+    "nome": "Colar Caminho",
+    "preco": 189.0,
+    "categoria": "colares",
+    "destaque": false,
+    "afirmacao": "Eu sou a estabilidade e a proteção do meu caminho.",
+    "descricao": "Mix de pedras em tons terrosos, verdes e vinho, com pingente de ágata azul profundo.",
+    "pedras": [
+      { "nome": "Jaspe", "significado": "Estabilidade" },
+      { "nome": "Ágata azul", "significado": "Proteção" }
+    ],
+    "material": "Pedras naturais, pingente de ágata e fecho banhado a ouro",
+    "fotos": ["/fotos/caminho-1.jpg"],
+    "fotos360": []
+  },
+  {
+    "slug": "colar-forca",
+    "nome": "Colar Força",
+    "preco": 209.0,
+    "categoria": "colares",
+    "destaque": false,
+    "afirmacao": "Eu sou a força inabalável que manifesta e protege a minha realidade.",
+    "descricao": "Jade verde intercalada com turquesa africana, olho de tigre no fecho e pingente de ágata azul-petróleo.",
+    "pedras": [
+      { "nome": "Jade", "significado": "Força" },
+      { "nome": "Turquesa africana", "significado": "Manifestação" },
+      { "nome": "Olho de tigre", "significado": "Proteção" }
+    ],
+    "material": "Pedras naturais, pingente de ágata e fecho banhado a ouro",
+    "fotos": ["/fotos/forca-1.jpg"],
+    "fotos360": []
+  },
+  {
+    "slug": "colar-prosperidade",
+    "nome": "Colar Prosperidade",
+    "preco": 199.0,
+    "categoria": "colares",
+    "destaque": false,
+    "afirmacao": "Eu sou a luz da prosperidade, a força e a expansão em ação.",
+    "descricao": "Contas em tom mel claro, quartzo fumê junto ao fecho e pingente de ágata natural em tons de areia.",
+    "pedras": [
+      { "nome": "Calcita mel", "significado": "Prosperidade" },
+      { "nome": "Quartzo fumê", "significado": "Força e aterramento" },
+      { "nome": "Ágata", "significado": "Expansão" }
+    ],
+    "material": "Pedras naturais, pingente de ágata e fecho banhado a ouro",
+    "fotos": ["/fotos/prosperidade-1.jpg"],
+    "fotos360": []
+  },
+  {
+    "slug": "colar-clareza",
+    "nome": "Colar Clareza",
+    "preco": 209.0,
+    "categoria": "colares",
+    "destaque": false,
+    "afirmacao": "Eu sou a clareza, a verdade e a soberania da minha mente.",
+    "descricao": "Azul profundo com contas redondas e cubos, toques de azul-acinzentado e pingente de ágata azul em gota.",
+    "pedras": [
+      { "nome": "Sodalita", "significado": "Clareza e verdade" },
+      { "nome": "Ágata azul", "significado": "Serenidade" }
+    ],
+    "material": "Pedras naturais, pingente de ágata e fecho banhado a ouro",
+    "fotos": ["/fotos/clareza-1.jpg"],
+    "fotos360": []
+  },
+  {
+    "slug": "pulseira-exemplo",
+    "nome": "Pulseira Lua (exemplo)",
+    "preco": 79.0,
+    "categoria": "pulseiras",
+    "destaque": false,
+    "afirmacao": "Produto de exemplo: troque ou apague.",
+    "descricao": "Este item está aqui só para mostrar como fica um produto ainda sem foto. Apague-o ou troque pelos dados de uma peça real.",
+    "pedras": [],
+    "material": "Pedras naturais e fecho banhado a ouro",
+    "fotos": [],
+    "fotos360": []
+  }
+]
