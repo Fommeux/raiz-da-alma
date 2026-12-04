@@ -8,13 +8,11 @@
   "instagram": "raizdaalmapedras",
   "email": "",
   "siteUrl": "https://raizdaalma.vercel.app",
-
   "inicio": {
     "fraseImpacto": "Sua essência, traduzida em pedra.",
     "textoAbertura": "Colares feitos à mão com pedras naturais, simbolismo e numerologia. Cada peça nasce com uma intenção — e encontra quem a reconhece.",
     "fotoAbertura": "/fotos/abertura.jpg"
   },
-
   "feitoAMao": {
     "titulo": "Feito à mão, uma pedra de cada vez",
     "texto": [
@@ -24,7 +22,6 @@
     ],
     "foto": "/fotos/sabedoria-1.jpg"
   },
-
   "depoimentos": [
     {
       "nome": "Nome da cliente",
@@ -42,20 +39,102 @@
       "exemplo": true
     }
   ],
-
   "categorias": [
-    { "id": "colares", "nome": "Colares", "descricao": "Pedras naturais e pingentes de ágata", "foto": "/fotos/mente-luminosa-1.jpg" },
-    { "id": "pulseiras", "nome": "Pulseiras", "descricao": "Para usar todos os dias" },
-    { "id": "brincos", "nome": "Brincos", "descricao": "Delicados e luminosos" },
-    { "id": "aneis", "nome": "Anéis", "descricao": "Pequenos amuletos" },
-    { "id": "conjuntos", "nome": "Conjuntos", "descricao": "Para presentear" }
+    {
+      "id": "colares",
+      "nome": "Colares",
+      "descricao": "Pedras naturais e pingentes de ágata",
+      "foto": "/fotos/mente-luminosa-1.jpg"
+    },
+    {
+      "id": "pulseiras",
+      "nome": "Pulseiras",
+      "descricao": "Para usar todos os dias"
+    },
+    {
+      "id": "brincos",
+      "nome": "Brincos",
+      "descricao": "Delicados e luminosos"
+    },
+    {
+      "id": "aneis",
+      "nome": "Anéis",
+      "descricao": "Pequenos amuletos"
+    },
+    {
+      "id": "conjuntos",
+      "nome": "Conjuntos",
+      "descricao": "Para presentear"
+    }
   ],
-
   "cuidadosPadrao": [
     "Retire a peça para tomar banho, nadar ou dormir.",
     "Evite contato com perfume, cremes e produtos de limpeza.",
     "Guarde no saquinho de juta que acompanha a peça, longe de outras joias.",
     "Limpe as pedras com um pano macio e seco.",
     "Para energizar, deixe a peça sob a luz da lua cheia."
-  ]
+  ],
+  "faixasPreco": [
+    {
+      "id": "ate-150",
+      "nome": "Até R$ 150",
+      "min": 0,
+      "max": 150
+    },
+    {
+      "id": "150-200",
+      "nome": "R$ 150 a R$ 200",
+      "min": 150,
+      "max": 200
+    },
+    {
+      "id": "200-250",
+      "nome": "R$ 200 a R$ 250",
+      "min": 200,
+      "max": 250
+    },
+    {
+      "id": "acima-250",
+      "nome": "Acima de R$ 250",
+      "min": 250,
+      "max": 999999
+    }
+  ],
+  "sobre": {
+    "titulo": "Uma marca que nasce da raiz",
+    "intro": [
+      "A Raiz da Alma nasceu do encontro entre pedras naturais, simbolismo e numerologia. A ideia é simples: uma peça bonita também pode carregar uma intenção.",
+      "Cada colar é pensado para um tipo de mulher e de momento — a líder, a comunicativa, a que busca paz, a que está construindo estabilidade. As pedras são escolhidas pelo que representam, e a combinação é feita para conversar com quem vai usar.",
+      "Escreva aqui, com suas palavras, como a marca começou e o que ela significa para você."
+    ],
+    "foto": "/fotos/raizes-1.jpg",
+    "processo": [
+      {
+        "titulo": "A intenção",
+        "texto": "Tudo começa por uma pergunta: para quem é esta peça e o que ela precisa lembrar todos os dias?"
+      },
+      {
+        "titulo": "A escolha das pedras",
+        "texto": "Pedras naturais selecionadas uma a uma, pela cor, pelo brilho e pelo significado. Nenhuma é igual à outra."
+      },
+      {
+        "titulo": "A montagem à mão",
+        "texto": "Conta por conta, com pequenos espaçadores e fecho banhado a ouro. O pingente de ágata é escolhido por último, para fechar a composição."
+      },
+      {
+        "titulo": "A afirmação",
+        "texto": "Cada colar ganha uma frase \"Eu sou…\", escrita à mão numa etiqueta de papel kraft."
+      },
+      {
+        "titulo": "O cuidado na entrega",
+        "texto": "A peça segue num saquinho de juta, pronta para ser sua ou para presentear alguém especial."
+      }
+    ],
+    "numerologia": "Algumas coleções seguem a numerologia: cada número traduz uma energia — liderança, comunicação, equilíbrio — e guia a escolha das pedras."
+  },
+  "contato": {
+    "titulo": "Vamos conversar?",
+    "texto": "Tire dúvidas, peça uma peça personalizada ou encomende um presente. Respondemos pelo WhatsApp.",
+    "horario": ""
+  }
 }
